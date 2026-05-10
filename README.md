@@ -1,2 +1,4 @@
-# basic-web-project
-Beginner web project using HTML and CSS
+# Basic Web Development Project
+
+This is a beginner-level web development project created using HTML and CSS.
+It includes a sample web page with forms, tables, images, and basic styling.
